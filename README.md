@@ -170,6 +170,7 @@ Survey papers are collected in **Surveys**; benchmark and dataset papers appear 
 | 2026 · arXiv | [Trojan Hippo Bench: A Dynamic Benchmark for Persistent Memory Attacks and Defenses in LLM Agents](https://arxiv.org/abs/2605.01970) | `Benchmark` · `Defense` | — |
 | 2026 · arXiv | [Your LLM Agent Can Leak Your Data: Data Exfiltration via Backdoored Tool Use](https://arxiv.org/abs/2604.05432) | `Attack` | — |
 | 2024 · NeurIPS | [AgentPoison: Red\-teaming LLM Agents via Poisoning Memory or Knowledge Bases](https://proceedings.neurips.cc/paper_files/paper/2024/hash/eb113910e9c3f6242541c1652e30dfd6-Abstract-Conference.html) | `Attack` | <a href="https://github.com/AI-secure/AgentPoison" title="Code repository"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-mark-light.svg"><img src="assets/github-mark.svg" width="18" height="18" alt="GitHub"></picture></a> |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | Productivity | - |
 
 <a id="topic-agent-tools"></a>
 
